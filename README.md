@@ -1,2 +1,2 @@
-# not_takip_uygulaması-
+# not_takip_uygulaması
 Kodlama Okuryazarlığı - Öğrenci Not Takibi Uygulaması
